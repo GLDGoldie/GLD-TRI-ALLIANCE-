@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WAG Tri-Alliance Clash Plan</title>
+<style>
+/* VOICE: clear, officer-briefing, scannable on a phone mid-battle
+   IDEA: the alliance's printed battle plan, kept in its navy-and-gold house style
+   PICTURE: the three team cards are the working thing, right under the title
+   COLOUR and TYPE: navy header, gold accent, white cards; DejaVu-like sans (system)
+   LAYOUT: header band, roster callout, team cards grid, battle clock list, chat copy box */
+:root{color-scheme:light dark;--bg:light-dark(#f5f6f8,#0f1824);--card:light-dark(#fff,#18263a);--ink:light-dark(#1e2a3a,#e6ebf2);--muted:light-dark(#4a5566,#a9b4c3);--navy:#16263a;--gold:#e9a93a;--row:light-dark(#e8edf4,#1d2d44);--warn:light-dark(#fdf3e1,#33281a);--warnink:light-dark(#8a5a00,#f0c070)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DejaVu Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+header{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold);padding:clamp(24px,4vw,44px) max(5vw,16px)}
+.kicker{color:var(--gold);font-weight:700;font-size:13px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.05;margin:10px 0 8px;text-wrap:balance}
+header p{margin:0;color:#c9d2de;font-size:15px}
+nav{display:flex;gap:18px;margin-top:16px;flex-wrap:wrap}nav a{color:var(--gold);font-size:14px;text-decoration:none;font-weight:700}
+main{max-width:900px;margin:0 auto;padding:24px max(4vw,16px) 48px}
+h2{font-size:24px;margin:36px 0 12px}
+.lead{font-size:17px}.small{font-size:14px;color:var(--muted)}
+.callout{background:var(--warn);border:1px solid var(--gold);border-radius:6px;padding:12px 16px;font-size:15px;margin:18px 0}
+.teams{display:grid;gap:12px}
+.team{background:var(--card);border-left:4px solid var(--gold);border-radius:4px;padding:14px 16px}
+.team h3{margin:0 0 6px;font-size:17px}.team .names{color:var(--muted);font-size:14px;margin:0 0 8px}
+.team p{margin:4px 0;font-size:15px}.team .note{color:var(--warnink)}
+.clock{display:grid;background:var(--card);border-radius:4px;overflow:hidden}
+.clock div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:14px 16px;font-size:15px}
+.clock div:nth-child(even){background:var(--row)}
+.clock b{white-space:nowrap;font-size:14px}
+@media(max-width:600px){.clock div{grid-template-columns:1fr;gap:2px}}
+.chat{background:var(--navy);color:#fff;border-radius:6px;padding:16px;margin-top:12px}
+.chat .row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.chat .label{color:var(--gold);font-weight:700;font-size:13px}
+button{font:inherit;font-size:14px;font-weight:700;background:var(--gold);color:#16263a;border:0;border-radius:6px;min-height:44px;padding:0 16px;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#chatText{margin:0;font-size:15px;line-height:1.5}
+footer{font-size:13px;color:var(--muted);margin-top:28px}
+</style></head><body>
+<header>
+  <div class="kicker">WAG / WEAREGOLDIE / KINGDOM #2408</div>
+  <h1>Tri-Alliance Clash</h1>
+  <p>Battle plan · Legion 1 assignments</p>
+  <nav><a href="#teams">Teams</a><a href="#clock">Battle clock</a><a href="#chat">Chat message</a></nav>
+</header>
+<main>
+  <p class="lead"><b>Win condition:</b> Take the nearest Garrison at minute 20 and keep a Transit Hub open. At minute 40, Biskote and Radacor go into the Temple together. The Hold team keeps the Garrison covered. Bubbles leads when online, and Palefox runs it whenever Bubbles is off.</p>
+  <p class="small"><b>In-game Legion 1:</b> 28/30 combatants · 10/10 substitutes · 2,166,014,666 displayed power.<br><b>Legion Commanders:</b> Abdullah and YRXXIV. The team assignments below are proposed. Confirm who can attend, and use the time shown in WAG’s event panel.</p>
+  <div class="callout"><b>Roster changes:</b> LØTHAR is out, so substitute <b>Ocram</b> moves into Strike. Swap them in the in-game Legion screen. Bubbles may only be on for part of the battle, so <b>Palefox</b> is Hold deputy and takes over without waiting.</div>
+
+  <h2 id="teams">Teams</h2>
+  <div class="teams">
+    <div class="team"><h3>HOLD (9) · Bubbles · Palefox deputy</h3>
+      <p class="names">Bubbles, Palefox, LESTAT St W, Sir Goldie, Leeroy5, Goldie10, Mike Wazowski, ShakaZulu, Ladiest Goldie</p>
+      <p>Take the home Ruin Cluster, then the nearest Garrison. Keep fresh squads one building behind it.</p>
+      <p class="note">If Bubbles is offline, Palefox calls Hold. Bubbles, say in chat when you leave and when you're back.</p></div>
+    <div class="team"><h3>STRIKE (9) · Biskote · Radacor deputy</h3>
+      <p class="names">Biskote, Radacor1980, Stormy_Knight, YRXXIV, Abdullah, durzo, Ocram, VaeLith, Goldie313</p>
+      <p>Take the forward cluster if it's open, then lead the Temple push. Only pressure a second Garrison if the first one is covered.</p></div>
+    <div class="team"><h3>FLEX (10) · Goldie · Bahaa deputy</h3>
+      <p class="names">Goldie, Bahaa, Dont Be a Menace, Olivia1, MACCYYY, Goldie_07, PabloTheGoldie, mad_hatter, Mohamed, Blah</p>
+      <p>Secure the Transit Hub, reinforce whichever team is under pressure, then support the Temple.</p></div>
+  </div>
+  <h3>Registered substitutes · 9 of 10 (Ocram moved up)</h3>
+  <p>Fairytale, HeavyMachinePT, Sir Angelos 2, DonutDisturbDani, TED, Chad_Powers, HERO MUHAMEM, Magdy, BabaPro.</p>
+  <p class="small">When filling open spots, put confirmed attendees first. Legion 1 determines the alliance ranking rewards.</p>
+  <p><b>If only 15–16 registered players show:</b> run 6 Hold / 6 Strike / 3–4 Flex and skip the far lane.</p>
+
+  <h2 id="clock">Battle clock</h2>
+  <div class="clock">
+    <div><b>Check-in</b><span>Check in 15 minutes early. Abdullah and YRXXIV confirm the captains and who will call the battle. Confirm whether Bubbles or Palefox is starting on Hold. Mark the home cluster, the Transit Hub, and the nearest Garrison.</span></div>
+    <div><b>0–3 min</b><span>Confirm your map side and first objective before the gates open.</span></div>
+    <div><b>3–20 min</b><span>Hold takes the home Ruin Cluster. Flex takes the Transit Hub. Strike takes a second cluster if one is open. Appoint captains at eligible buildings for energy recovery.</span></div>
+    <div><b>20–40 min</b><span>Hold secures the nearest Garrison (1,800 points/min vs. 600 for a cluster), led by Bubbles or Palefox, whoever is on. At minute 37, stage fresh Strike squads near the Temple route. Flex keeps the hub open.</span></div>
+    <div><b>40–60 min</b><span>Strike goes in together. Bahaa sends reinforcements. Hold keeps the Garrison, with Palefox calling it if Bubbles is off. Hold the Temple at the horn for its bonus. If it's lost, retake it together only if there's time. Otherwise protect your scoring buildings.</span></div>
+  </div>
+  <p><b>Energy:</b> Pull damaged squads back to an uncontested friendly building to Conscript. Save instant revives for squads that can get back to a decisive fight.</p>
+
+  <h2 id="chat">Copy for alliance chat</h2>
+  <div class="chat">
+    <div class="row"><span class="label">ALLIANCE CHAT MESSAGE</span><button id="copyBtn" type="button">Copy</button></div>
+    <p id="chatText">WAG TRI-ALLIANCE: Check in 15 min early. Follow calls from Abdullah and YRXXIV. Goldie and Bahaa run Flex. Hold (Bubbles, or Palefox when Bubbles is off) takes home cluster, then Garrison at 20. Biskote + Rad lead Temple at 40. Flex keeps the hub open. Regroup at 37. Keep Garrison covered and hold Temple through the horn. Follow markers; don’t chase kills.</p>
+  </div>
+  <footer>Rules: Century Games Help Center · Building scores and event phases · Squad mechanics</footer>
+</main>
+<script>{
+const b=document.getElementById('copyBtn'),t=document.getElementById('chatText');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(t.textContent);b.textContent='Copied'}catch(e){const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, copy it'}setTimeout(()=>b.textContent='Copy',2500)});
+}</script>
+</body></html>
